@@ -1,0 +1,53 @@
+#ifndef AT_COMMAND_H
+#define AT_COMMAND_H
+
+#include "main.h"
+
+HAL_StatusTypeDef at_send_wait(UART_HandleTypeDef* huart, const char* cmd,
+                               const char* expect, uint32_t timeout_ms);
+uint8_t ml307Connect(void);
+uint8_t espConnectWiFi(void);
+uint8_t espConnectTCP(void);
+void sendTCPData(const char* data);
+void sendOnlineNotification(ConnType_t conn);
+void configWIFI(const char* msg);
+void onServerMessage(const char* msg, ConnType_t from);
+void powerOnESP(void);
+void powerOnML307(void);
+char* getParamValue(const char* data, const char* param);
+
+void powerOnESP(void)
+{
+    HAL_GPIO_WritePin(ESP_RST_GPIO_Port, ESP_RST_Pin, GPIO_PIN_RESET);
+    HAL_Delay(50);
+    HAL_GPIO_WritePin(ESP_RST_GPIO_Port, ESP_RST_Pin, GPIO_PIN_SET);
+    HAL_Delay(500);
+}
+
+void powerOnML307(void)
+{
+    HAL_GPIO_WritePin(ML307_PWR_KEY_GPIO_Port, ML307_PWR_KEY_Pin, GPIO_PIN_SET);
+    HAL_Delay(100);
+    HAL_GPIO_WritePin(ML307_PWR_KEY_GPIO_Port, ML307_PWR_KEY_Pin, GPIO_PIN_RESET);
+    HAL_Delay(2000);
+    HAL_GPIO_WritePin(ML307_PWR_KEY_GPIO_Port, ML307_PWR_KEY_Pin, GPIO_PIN_SET);
+    HAL_Delay(5000);
+}
+
+void sendTCPData(const char* data)
+{
+    if (can_4G) {
+        // 发送给 ML307S
+    } else if (can_WIFI) {
+        // 发送给 ESP-01S
+    }
+}
+
+void sendStatusReport(void)
+{
+    char msg[128];
+    snprintf(msg, sizeof(msg), "uid=%s&pw=%s&event=S&V=%d%d",
+             "STM32F103", DEVICE_PW, can_4G, can_WIFI);
+    sendTCPData(msg);
+}
+#endif

@@ -1,0 +1,159 @@
+/**
+  ******************************************************************************
+  * @file    system_stm32f1xx.c
+  * @brief   CMSIS Cortex-M3 Device Peripheral Access Layer System Source File.
+  *
+  * This file provides two functions and one global variable to be used by the
+  * HAL (Human Abstraction Layer) or application:
+  *
+  *      - SystemInit(): Setups the system clock (System clock source, PLL Multiplier factors,
+  *                      AHB/APBx prescalers and Flash settings).
+  *                      This function is called at startup just after reset and
+  *                      before branch to main program. This call is made inside
+  *                      the "startup_stm32f1xx.s" file.
+  *
+  *      - SystemCoreClock variable: Contains the core clock (HCLK), it can be used
+  *                                  by the user application to setup the SysTick
+  *                                  timer or configure other parameters.
+  *
+  *      - SystemCoreClockUpdate(): Updates the variable SystemCoreClock and must
+  *                                 be called whenever the core clock is changed
+  *                                 during program execution.
+  *
+  * This file configures the system clock as follows:
+  *-----------------------------------------------------------------------------
+  * System Clock source                    | PLL (HSE)
+  *-----------------------------------------------------------------------------
+  * SYSCLK(Hz)                             | 72000000
+  *-----------------------------------------------------------------------------
+  * HCLK(Hz)                               | 72000000
+  *-----------------------------------------------------------------------------
+  * AHB Prescaler                          | 1
+  *-----------------------------------------------------------------------------
+  * APB1 Prescaler                         | 2
+  *-----------------------------------------------------------------------------
+  * APB2 Prescaler                         | 1
+  *-----------------------------------------------------------------------------
+  * HSE Frequency(Hz)                      | 8000000
+  *-----------------------------------------------------------------------------
+  * PLLMUL                                 | 9
+  *-----------------------------------------------------------------------------
+  * PREDIV1                                | 1
+  *-----------------------------------------------------------------------------
+  * USB Clock                              | Not Used
+  *-----------------------------------------------------------------------------
+  * VDD(V)                                 | 3.3
+  *-----------------------------------------------------------------------------
+  * Main regulator output voltage          | Scale1 mode
+  *-----------------------------------------------------------------------------
+  * Flash Latency(WS)                      | 2
+  *-----------------------------------------------------------------------------
+  * Prefetch Buffer                        | ON
+  *-----------------------------------------------------------------------------
+  */
+
+#include "stm32f1xx.h"
+
+// 全局变量
+uint32_t SystemCoreClock = 72000000;
+
+// 分频表（AHB）
+const uint8_t AHBPrescTable[16] = {0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 4, 6, 7, 8, 9};
+
+// 分频表（APB）
+const uint8_t APBPrescTable[8] = {0, 0, 0, 0, 1, 2, 3, 4};
+
+/**
+  * @brief  Setup the microcontroller system
+  *         Initialize the Embedded Flash Interface, the PLL and update the
+  *         SystemCoreClock variable.
+  * @param  None
+  * @retval None
+  */
+void SystemInit(void)
+{
+    // 这里通常不需要用户实现，HAL 会处理
+    // 向量表重定位（如果使用）
+#ifdef VECT_TAB_SRAM
+    SCB->VTOR = SRAM_BASE | VECT_TAB_OFFSET;
+#else
+    SCB->VTOR = FLASH_BASE | VECT_TAB_OFFSET;
+#endif
+}
+
+/**
+  * @brief  Update SystemCoreClock variable according to Clock Register Values.
+  *         The SystemCoreClock variable contains the core clock (HCLK), it can
+  *         be used by the user application to setup the SysTick timer or configure
+  *         other parameters.
+  *
+  * @note   Each time the core clock (HCLK) changes, this function must be called
+  *         to update SystemCoreClock variable value. Otherwise, any configuration
+  *         based on this variable will be incorrect.
+  *
+  * @note   - The system frequency computed by this function is not the real
+  *           frequency in the chip. It is calculated based on the predefined
+  *           constant and the selected clock source:
+  *
+  *           - If SYSCLK source is HSI, SystemCoreClock will contain the HSI_VALUE(*)
+  *
+  *           - If SYSCLK source is HSE, SystemCoreClock will contain the HSE_VALUE(**)
+  *
+  *           - If SYSCLK source is PLL, SystemCoreClock will contain the HSE_VALUE(*)
+  *             or HSI_VALUE(*) multiplied by the PLL multiplier.
+  *
+  *         (*) HSI_VALUE is a constant defined in stm32f1xx.h file (default value
+  *             8 MHz) but the real value may vary depending on the variations
+  *             in voltage and temperature.
+  *
+  *         (**) HSE_VALUE is a constant defined in stm32f1xx.h file (default value
+  *              8 MHz or 25 MHz, depending on the product used), user has to ensure
+  *              that HSE_VALUE is same as the real frequency of the crystal used.
+  *              Otherwise, this function may have wrong result.
+  *
+  *         - The result of this function could be not correct when using fractional
+  *           value for HSE crystal.
+  * @param  None
+  * @retval None
+  */
+void SystemCoreClockUpdate(void)
+{
+    uint32_t tmp = 0, pllmull = 0, pllsource = 0;
+
+    // 获取当前系统时钟源
+    tmp = RCC->CFGR & RCC_CFGR_SWS;
+
+    switch (tmp) {
+        case 0x00:  // HSI
+            SystemCoreClock = HSI_VALUE;
+            break;
+        case 0x04:  // HSE
+            SystemCoreClock = HSE_VALUE;
+            break;
+        case 0x08:  // PLL
+            pllmull = RCC->CFGR & RCC_CFGR_PLLMULL;
+            pllsource = RCC->CFGR & RCC_CFGR_PLLSRC;
+
+            pllmull = (pllmull >> 18) + 2; // PLLMUL register values are offset by 2
+
+            if (pllsource == 0x00) {
+                // HSI/2
+                SystemCoreClock = (HSI_VALUE >> 1) * pllmull;
+            } else {
+                // HSE
+                SystemCoreClock = HSE_VALUE * pllmull;
+            }
+
+            if (RCC->CFGR & RCC_CFGR_PLLXTPRE) {
+                SystemCoreClock /= 2;
+            }
+            break;
+        default:
+            SystemCoreClock = HSI_VALUE;
+            break;
+    }
+
+    // 计算 HCLK 频率
+    tmp = AHBPrescTable[(RCC->CFGR & RCC_CFGR_HPRE) >> 4];
+    SystemCoreClock >>= tmp;
+}

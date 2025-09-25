@@ -1,0 +1,286 @@
+2025-09-19 07:36:53,485 [INFO] WebApp:194 - Connection lost
+2025-09-19 07:39:17,253 [INFO] WebApp:191 - Connection restablished
+2025-09-19 08:17:52,744 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 350062192 Bytes (909115392)
+2025-09-19 08:17:55,872 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-09-19 08:17:55,872 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FREERTOS
+2025-09-19 08:17:55,872 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-09-19 08:17:55,872 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-09-19 08:17:55,872 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-09-19 08:17:55,872 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: IWDG
+2025-09-19 08:17:55,872 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: DMA
+2025-09-19 08:17:55,872 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-09-19 08:17:55,873 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-09-19 08:17:55,873 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-09-19 08:17:55,951 [INFO] CodeGenerator:892 - code generatio: config db path: D:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-09-19 08:17:56,042 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-19 08:17:56,042 [INFO] Argument:327 - 	 sub Args: 
+2025-09-19 08:17:56,042 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Channel6
+2025-09-19 08:17:56,042 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Channel6
+2025-09-19 08:17:56,042 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-19 08:17:56,042 [INFO] Argument:327 - 	 sub Args: 
+2025-09-19 08:17:56,042 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-19 08:17:56,043 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-19 08:17:56,043 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-19 08:17:56,043 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-19 08:17:56,043 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-19 08:17:56,043 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-19 08:17:56,043 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-19 08:17:56,043 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-19 08:17:56,043 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-19 08:17:56,043 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-19 08:17:56,043 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-19 08:17:56,043 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-19 08:17:56,043 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_HIGH
+2025-09-19 08:17:56,043 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_HIGH
+2025-09-19 08:17:56,043 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-19 08:17:56,044 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-19 08:17:56,063 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-19 08:17:56,069 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-19 08:17:56,069 [INFO] Argument:327 - 	 sub Args: 
+2025-09-19 08:17:56,069 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Channel3
+2025-09-19 08:17:56,069 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Channel3
+2025-09-19 08:17:56,069 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-19 08:17:56,069 [INFO] Argument:327 - 	 sub Args: 
+2025-09-19 08:17:56,070 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-19 08:17:56,070 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-19 08:17:56,070 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-19 08:17:56,070 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-19 08:17:56,070 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-19 08:17:56,070 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-19 08:17:56,070 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-19 08:17:56,070 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-19 08:17:56,070 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-19 08:17:56,070 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-19 08:17:56,070 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-19 08:17:56,070 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-19 08:17:56,070 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_HIGH
+2025-09-19 08:17:56,070 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_HIGH
+2025-09-19 08:17:56,070 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-19 08:17:56,070 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-19 08:17:56,070 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-19 08:17:56,071 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-19 08:17:56,498 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\license.tmp_save
+2025-09-19 08:17:56,938 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\license.tmp
+2025-09-19 08:17:57,448 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\gpio.tmp_save
+2025-09-19 08:17:57,716 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\gpio.tmp
+2025-09-19 08:18:00,588 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-09-19 08:18:00,604 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_inc.tmp_save
+2025-09-19 08:18:00,881 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_inc.tmp
+2025-09-19 08:18:00,926 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_vars.tmp_save
+2025-09-19 08:18:01,183 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_vars.tmp
+2025-09-19 08:18:01,311 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_pfp.tmp_save
+2025-09-19 08:18:01,646 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_pfp.tmp
+2025-09-19 08:18:01,682 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_obj_creat.tmp_save
+2025-09-19 08:18:01,935 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_obj_creat.tmp
+2025-09-19 08:18:01,967 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_kernelStart.tmp_save
+2025-09-19 08:18:02,197 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_kernelStart.tmp
+2025-09-19 08:18:02,223 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_default_thread.tmp_save
+2025-09-19 08:18:02,390 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_default_thread.tmp
+2025-09-19 08:18:02,413 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_threads.tmp_save
+2025-09-19 08:18:02,539 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_threads.tmp
+2025-09-19 08:18:02,604 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-09-19 08:18:02,634 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_inc.tmp_save
+2025-09-19 08:18:02,823 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_inc.tmp
+2025-09-19 08:18:02,831 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_vars.tmp_save
+2025-09-19 08:18:02,956 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_vars.tmp
+2025-09-19 08:18:02,962 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_pfp.tmp_save
+2025-09-19 08:18:03,196 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_pfp.tmp
+2025-09-19 08:18:03,205 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_obj_creat.tmp_save
+2025-09-19 08:18:03,326 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_obj_creat.tmp
+2025-09-19 08:18:03,332 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_kernelStart.tmp_save
+2025-09-19 08:18:03,438 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_kernelStart.tmp
+2025-09-19 08:18:03,446 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_default_thread.tmp_save
+2025-09-19 08:18:03,539 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_default_thread.tmp
+2025-09-19 08:18:03,545 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_threads.tmp_save
+2025-09-19 08:18:03,623 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_threads.tmp
+2025-09-19 08:18:03,630 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\FreeRTOSConfig.h_save
+2025-09-19 08:18:03,879 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\FreeRTOSConfig.h
+2025-09-19 08:18:03,923 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\freertos.c_save
+2025-09-19 08:18:04,200 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\freertos.c
+2025-09-19 08:18:04,433 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\dma.tmp_save
+2025-09-19 08:18:04,624 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\dma.tmp
+2025-09-19 08:18:04,692 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\dma_GV.tmp_save
+2025-09-19 08:18:04,804 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\dma_GV.tmp
+2025-09-19 08:18:04,891 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\stm32f1xx_it.c_save
+2025-09-19 08:18:05,507 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\stm32f1xx_it.c
+2025-09-19 08:18:05,560 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\stm32f1xx_it.h_save
+2025-09-19 08:18:05,707 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\stm32f1xx_it.h
+2025-09-19 08:18:05,750 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\stm32f1xx_hal_msp.c_save
+2025-09-19 08:18:06,181 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\stm32f1xx_hal_msp.c
+2025-09-19 08:18:06,201 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\system.tmp_save
+2025-09-19 08:18:06,320 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\system.tmp
+2025-09-19 08:18:06,382 [INFO] CodeEngine:321 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\stm32f1xx_hal_conf.h_save
+2025-09-19 08:18:06,586 [INFO] CodeEngine:345 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\stm32f1xx_hal_conf.h
+2025-09-19 08:18:06,656 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\main.h_save
+2025-09-19 08:18:07,059 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\main.h
+2025-09-19 08:18:07,100 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\main.c_save
+2025-09-19 08:18:07,510 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\main.c
+2025-09-19 08:18:09,771 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 1508mS.
+2025-09-19 08:18:09,783 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-09-19 08:18:10,250 [INFO] ConfigFileManager:1595 - The Die is : DIE414
+2025-09-19 08:18:14,973 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 5191mS.
+2025-09-19 08:18:14,974 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-09-19 08:18:14,981 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
+2025-09-19 08:39:42,479 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 698153536 Bytes (909115392)
+2025-09-19 08:39:44,972 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-09-19 08:39:44,972 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FREERTOS
+2025-09-19 08:39:44,973 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-09-19 08:39:44,973 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-09-19 08:39:44,973 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-09-19 08:39:44,973 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: IWDG
+2025-09-19 08:39:44,973 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: DMA
+2025-09-19 08:39:44,973 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-09-19 08:39:44,974 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-09-19 08:39:44,974 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-09-19 08:39:44,975 [INFO] CodeGenerator:892 - code generatio: config db path: D:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-09-19 08:39:45,014 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-19 08:39:45,014 [INFO] Argument:327 - 	 sub Args: 
+2025-09-19 08:39:45,014 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Channel6
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Channel6
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-19 08:39:45,015 [INFO] Argument:327 - 	 sub Args: 
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_HIGH
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_HIGH
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-19 08:39:45,015 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-19 08:39:45,015 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-19 08:39:45,016 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-19 08:39:45,019 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-19 08:39:45,020 [INFO] Argument:327 - 	 sub Args: 
+2025-09-19 08:39:45,020 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Channel3
+2025-09-19 08:39:45,020 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Channel3
+2025-09-19 08:39:45,020 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-19 08:39:45,020 [INFO] Argument:327 - 	 sub Args: 
+2025-09-19 08:39:45,020 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-19 08:39:45,020 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-19 08:39:45,020 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-19 08:39:45,020 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-19 08:39:45,020 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-19 08:39:45,020 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-19 08:39:45,020 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-19 08:39:45,020 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-19 08:39:45,020 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-19 08:39:45,020 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-19 08:39:45,020 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-19 08:39:45,021 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-19 08:39:45,021 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_HIGH
+2025-09-19 08:39:45,021 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_HIGH
+2025-09-19 08:39:45,021 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-19 08:39:45,021 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-19 08:39:45,268 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\license.tmp_save
+2025-09-19 08:39:45,556 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\license.tmp
+2025-09-19 08:39:45,727 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\gpio.tmp_save
+2025-09-19 08:39:45,872 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\gpio.tmp
+2025-09-19 08:39:46,349 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-09-19 08:39:46,357 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_inc.tmp_save
+2025-09-19 08:39:46,476 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_inc.tmp
+2025-09-19 08:39:46,492 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_vars.tmp_save
+2025-09-19 08:39:46,558 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_vars.tmp
+2025-09-19 08:39:46,591 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_pfp.tmp_save
+2025-09-19 08:39:46,662 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_pfp.tmp
+2025-09-19 08:39:46,698 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_obj_creat.tmp_save
+2025-09-19 08:39:46,778 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_obj_creat.tmp
+2025-09-19 08:39:46,783 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_kernelStart.tmp_save
+2025-09-19 08:39:46,857 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_kernelStart.tmp
+2025-09-19 08:39:46,904 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_default_thread.tmp_save
+2025-09-19 08:39:46,964 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_default_thread.tmp
+2025-09-19 08:39:46,980 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_threads.tmp_save
+2025-09-19 08:39:47,044 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_threads.tmp
+2025-09-19 08:39:47,057 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-09-19 08:39:47,065 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_inc.tmp_save
+2025-09-19 08:39:47,202 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_inc.tmp
+2025-09-19 08:39:47,206 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_vars.tmp_save
+2025-09-19 08:39:47,285 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_vars.tmp
+2025-09-19 08:39:47,291 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_pfp.tmp_save
+2025-09-19 08:39:47,353 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_pfp.tmp
+2025-09-19 08:39:47,358 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_obj_creat.tmp_save
+2025-09-19 08:39:47,444 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_obj_creat.tmp
+2025-09-19 08:39:47,450 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_kernelStart.tmp_save
+2025-09-19 08:39:47,519 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_kernelStart.tmp
+2025-09-19 08:39:47,523 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_default_thread.tmp_save
+2025-09-19 08:39:47,589 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_default_thread.tmp
+2025-09-19 08:39:47,593 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_threads.tmp_save
+2025-09-19 08:39:47,653 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\rtos_threads.tmp
+2025-09-19 08:39:47,660 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\FreeRTOSConfig.h_save
+2025-09-19 08:39:47,773 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\FreeRTOSConfig.h
+2025-09-19 08:39:47,802 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\freertos.c_save
+2025-09-19 08:39:47,905 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\freertos.c
+2025-09-19 08:39:47,939 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\dma.tmp_save
+2025-09-19 08:39:48,063 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\dma.tmp
+2025-09-19 08:39:48,067 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\dma_GV.tmp_save
+2025-09-19 08:39:48,127 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\dma_GV.tmp
+2025-09-19 08:39:48,165 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\stm32f1xx_it.c_save
+2025-09-19 08:39:48,509 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\stm32f1xx_it.c
+2025-09-19 08:39:48,618 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\stm32f1xx_it.h_save
+2025-09-19 08:39:48,681 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\stm32f1xx_it.h
+2025-09-19 08:39:48,705 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\stm32f1xx_hal_msp.c_save
+2025-09-19 08:39:48,954 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\stm32f1xx_hal_msp.c
+2025-09-19 08:39:48,958 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\system.tmp_save
+2025-09-19 08:39:49,036 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\MXTmpFiles\system.tmp
+2025-09-19 08:39:49,061 [INFO] CodeEngine:321 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\stm32f1xx_hal_conf.h_save
+2025-09-19 08:39:49,253 [INFO] CodeEngine:345 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\stm32f1xx_hal_conf.h
+2025-09-19 08:39:49,307 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\main.h_save
+2025-09-19 08:39:49,503 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Inc\main.h
+2025-09-19 08:39:49,522 [INFO] CodeEngine:265 - oldGeneratedFile, F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\main.c_save
+2025-09-19 08:39:49,734 [INFO] CodeEngine:289 - Generated code: F:\my\pcb\STM32CubeIDE\STM32_4G_WIFI_DualLink5\Core\Src\main.c
+2025-09-19 08:39:50,878 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 688mS.
+2025-09-19 08:39:50,884 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-09-19 08:39:51,000 [INFO] ConfigFileManager:1595 - The Die is : DIE414
+2025-09-19 08:39:52,709 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1825mS.
+2025-09-19 08:39:52,710 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
+2025-09-19 08:39:52,714 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.

@@ -1,0 +1,1 @@
+#ifndef FLASH_EEPROM_H#define FLASH_EEPROM_H#include "main.h"void readWifiConfig(WifiConfig_t* cfg);HAL_StatusTypeDef saveWifiConfig(WifiConfig_t* cfg);#endif

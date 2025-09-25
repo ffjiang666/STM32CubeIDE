@@ -1,0 +1,84 @@
+20:26:43 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+20:33:30 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+20:34:56 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+20:39:51 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+20:43:14 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+20:46:29 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+20:49:07 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+21:36:05 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+22:00:12 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+22:07:10 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+22:07:36 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 
+22:08:16 **** Incremental Build of configuration Debug for project STM32_4G_WIFI_DualLink5 ****
+make -j8 all 
+arm-none-eabi-size  STM32_4G_WIFI_DualLink5.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21792	     16	   6856	  28664	   6ff8	STM32_4G_WIFI_DualLink5.elf
+Finished building: default.size.stdout
+ 

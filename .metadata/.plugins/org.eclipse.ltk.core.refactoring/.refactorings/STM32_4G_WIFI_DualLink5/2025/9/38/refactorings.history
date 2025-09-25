@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;STM32_4G_WIFI_DualLink5/STM32_4G_WIFI_DualLink.ioc&apos; to &apos;STM32_4G_WIFI_DualLink5.ioc&apos;" description="Rename resource &apos;STM32_4G_WIFI_DualLink.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="STM32_4G_WIFI_DualLink.ioc" name="STM32_4G_WIFI_DualLink5.ioc" stamp="1758166834743" updateReferences="true"/>
+</session>

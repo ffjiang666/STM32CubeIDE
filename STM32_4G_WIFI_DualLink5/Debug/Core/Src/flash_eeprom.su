@@ -1,0 +1,2 @@
+../Core/Src/flash_eeprom.c:11:6:readWifiConfig	16	static
+../Core/Src/flash_eeprom.c:17:19:saveWifiConfig	56	static
